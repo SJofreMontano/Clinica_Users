@@ -1,0 +1,10 @@
+fastapi[all]
+uvicorn
+firebase-admin
+python-dotenv
+pydantic-settings
+pydantic[email]
+requests
+sqlalchemy
+asyncpg
+python-multipart

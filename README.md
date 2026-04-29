@@ -1,4 +1,4 @@
-# 🏥 Backend Sistema Clínico - API de Autenticación
+#  Backend Sistema Auth
 
 Este proyecto es el núcleo del backend para la gestión de usuarios (Pacientes, Médicos y Gestores) de un sistema clínico. Está construido con **FastAPI** e integrado con **Firebase Authentication** para manejar un sistema de seguridad robusto basado en Roles (RBAC) mediante JWT y Custom Claims.
 

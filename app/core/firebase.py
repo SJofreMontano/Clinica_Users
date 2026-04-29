@@ -3,7 +3,7 @@ import os
 from typing import Any
 from firebase_admin import auth, credentials, initialize_app
 from firebase_admin.auth import ExpiredIdTokenError, UserRecord
-from app.core.logger import setup_logger # Asegúrate de colocar tu logger aquí
+from app.core.logger import setup_logger 
 
 logger = setup_logger("firebase")
 
@@ -11,7 +11,7 @@ class FirebaseAuth:
     def __init__(self):
         self.app = None
         self.lock = asyncio.Lock()
-        # Leemos la ruta desde las variables de entorno
+        # Variables de entorno
         self.credentials_path = os.getenv("FIREBASE_CREDENTIALS_PATH", "credenciales/firebase-sdk.json")
 
     async def start(self):

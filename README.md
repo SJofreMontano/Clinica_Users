@@ -37,3 +37,22 @@ source venv/bin/activate
 ```
 pip install -r requirements.txt
 ```
+
+### 4. Variables de entorno
+```
+.env de ejemplo
+
+ENVIRONMENT=development
+API_V1_STR=/api/v1
+
+# Autenticación Firebase
+FIREBASE_CREDENTIALS_PATH=credenciales/firebase-sdk.json
+FIREBASE_WEB_API_KEY=tu_clave_api_web_de_firebase_aqui
+
+```
+
+### 5. Ejecucion
+```
+uvicorn app.main:app --reload
+
+```

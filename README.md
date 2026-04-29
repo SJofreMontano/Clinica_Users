@@ -26,3 +26,14 @@ Para levantar este proyecto, necesitas:
 ```bash
 git clone <URL_DE_TU_REPOSITORIO>
 cd <NOMBRE_DE_LA_CARPETA
+```
+
+### 2. Entorno
+```
+python3 -m venv venv
+source venv/bin/activate
+```
+### 3. Dependencias
+```
+pip install -r requirements.txt
+```
